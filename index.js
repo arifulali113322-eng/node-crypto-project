@@ -9,3 +9,8 @@ class Block {
 
 const genesisBlock = new Block(0, "10/12/2026", "Genesis Block", "0");
 console.log(genesisBlock);
+class Blockchain {
+  constructor() {
+    this.chain = [genesisBlock];
+  }
+}
