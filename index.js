@@ -23,3 +23,8 @@ getLatestBlock() {
       this.getLatestBlock().previousHash;
     this.chain.push(newBlock);
   }
+let myCoin = new Blockchain();
+myCoin.addBlock(new Block(1, "12/12/2026", { amount: 4 }));
+myCoin.addBlock(new Block(2, "14/12/2026", { amount: 10 }));
+
+console.log(JSON.stringify(myCoin, null, 4));
