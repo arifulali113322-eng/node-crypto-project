@@ -14,3 +14,12 @@ class Blockchain {
     this.chain = [genesisBlock];
   }
 }
+getLatestBlock() {
+    return this.chain[this.chain.length - 1];
+  }
+
+  addBlock(newBlock) {
+    newBlock.previousHash =
+      this.getLatestBlock().previousHash;
+    this.chain.push(newBlock);
+  }
